@@ -12,14 +12,14 @@ public enum Theme
 
 ## Enumeration Cases
 
-### `light`
-
-``` swift
-case light
-```
-
 ### `dark`
 
 ``` swift
 case dark
+```
+
+### `light`
+
+``` swift
+case light
 ```
