@@ -1,5 +1,7 @@
 # defaultDeviceNames
 
+Default devices used in `View.previewAsScreen(deviceNames:​)`
+
 ``` swift
 let defaultDeviceNames: [String] = [
     "iPhone 8",

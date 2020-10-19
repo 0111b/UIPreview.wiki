@@ -1,17 +1,26 @@
 # Types
 
-  - [UICatalog.Preview](./UICatalog_Preview)
-  - [UICatalog.PreviewConfiguration](./UICatalog_PreviewConfiguration)
-  - [UICatalog.Theme](./UICatalog_Theme)
-  - [UICatalog.PreviewDescriptor](./UICatalog_PreviewDescriptor)
-  - [UICatalog](./UICatalog)
-  - [UIViewControllerWrapper](./UIViewControllerWrapper)
-  - [UIViewWrapper](./UIViewWrapper)
-  - [ViewCoordinator](./ViewCoordinator)
+  - [UICatalog.Preview](./UICatalog_Preview):
+    Generated preview instance
+  - [UICatalog.PreviewConfiguration](./UICatalog_PreviewConfiguration):
+    Configuration which will be used for preview generation
+  - [UICatalog.Theme](./UICatalog_Theme):
+    Represents color scheme
+  - [UICatalog.PreviewDescriptor](./UICatalog_PreviewDescriptor):
+    Describes the preview that will be generated
+  - [UICatalog](./UICatalog):
+    Global namespace for the catalog
+  - [UIViewControllerWrapper](./UIViewControllerWrapper):
+    Generic helper to display `UIViewController` in the Swift UI
+  - [UIViewWrapper](./UIViewWrapper):
+    Generic helper to display `UIView` in the Swift UI
+  - [ViewCoordinator](./ViewCoordinator):
+    Coordinates `UIView` and `UIViewController` updates
 
 # Protocols
 
-  - [UICatalogPresentable](./UICatalogPresentable)
+  - [UICatalogPresentable](./UICatalogPresentable):
+    Item that can be presented in the UICatalog
 
 # Global Typealiases
 
@@ -19,4 +28,5 @@
 
 # Global Variables
 
-  - [defaultDeviceNames](./defaultDeviceNames)
+  - [defaultDeviceNames](./defaultDeviceNames):
+    Default devices used in `View.previewAsScreen(deviceNames:)`
