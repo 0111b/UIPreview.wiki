@@ -70,15 +70,15 @@ Preview title
 let title: String
 ```
 
-### `preview`
+## Methods
+
+### `preview()`
 
 Returns generated preview
 
 ``` swift
-var preview: Preview
+public func preview() -> Preview
 ```
-
-## Methods
 
 ### `hash(into:)`
 

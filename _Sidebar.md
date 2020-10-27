@@ -5,6 +5,7 @@
   - [UICatalog.Preview](./UICatalog.Preview)
   - [UICatalog.PreviewConfiguration](./UICatalog.PreviewConfiguration)
   - [UICatalog.PreviewDescriptor](./UICatalog.PreviewDescriptor)
+  - [UICatalog.PreviewItemStyleConfiguration](./UICatalog.PreviewItemStyleConfiguration)
   - [UICatalog.Theme](./UICatalog.Theme)
   - [UIViewControllerWrapper](./UIViewControllerWrapper)
   - [UIViewWrapper](./UIViewWrapper)
@@ -15,6 +16,7 @@
 <details>
 <summary>Protocols</summary>
 
+  - [PreviewItemStyle](./PreviewItemStyle)
   - [UICatalogPresentable](./UICatalogPresentable)
 
 </details>

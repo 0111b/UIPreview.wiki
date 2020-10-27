@@ -8,6 +8,7 @@
     Represents color scheme
   - [UICatalog.PreviewDescriptor](./UICatalog_PreviewDescriptor):
     Describes the preview that will be generated
+  - [UICatalog.PreviewItemStyleConfiguration](./UICatalog_PreviewItemStyleConfiguration)
   - [UICatalog](./UICatalog):
     Global namespace for the catalog
   - [UIViewControllerWrapper](./UIViewControllerWrapper):
@@ -19,6 +20,7 @@
 
 # Protocols
 
+  - [PreviewItemStyle](./PreviewItemStyle)
   - [UICatalogPresentable](./UICatalogPresentable):
     Item that can be presented in the UICatalog
 

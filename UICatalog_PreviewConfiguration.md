@@ -3,7 +3,7 @@
 Configuration which will be used for preview generation
 
 ``` swift
-public struct PreviewConfiguration
+@available(iOS 13, *) public struct PreviewConfiguration
 ```
 
 ## Initializers
@@ -13,7 +13,7 @@ public struct PreviewConfiguration
 Creates new instance
 
 ``` swift
-public init(themes: [Theme] = Theme.allCases, contentSize: [UIContentSizeCategory] = [.unspecified], size: CGSize? = nil)
+public init(themes: [UICatalog.Theme] = UICatalog.Theme.allCases, contentSize: [UIContentSizeCategory] = [.unspecified], size: CGSize? = nil)
 ```
 
 #### Parameters
@@ -29,7 +29,7 @@ public init(themes: [Theme] = Theme.allCases, contentSize: [UIContentSizeCategor
 Adjusts the size of the generated preview
 
 ``` swift
-public func with(size newSize: CGSize) -> PreviewConfiguration
+public func with(size newSize: CGSize) -> UICatalog.PreviewConfiguration
 ```
 
 #### Parameters
@@ -39,3 +39,9 @@ public func with(size newSize: CGSize) -> PreviewConfiguration
 #### Returns
 
 updated configuration
+
+### `with(itemStyle:)`
+
+``` swift
+public func with(itemStyle: PreviewItemStyle) -> UICatalog.PreviewConfiguration
+```
