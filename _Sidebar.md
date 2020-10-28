@@ -22,13 +22,6 @@
 </details>
 
 <details>
-<summary>Global Typealiases</summary>
-
-  - [UIViewCatalogPresentable](./UIViewCatalogPresentable)
-
-</details>
-
-<details>
 <summary>Global Variables</summary>
 
   - [defaultDeviceNames](./defaultDeviceNames)

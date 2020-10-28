@@ -1,5 +1,7 @@
 # PreviewItemStyle
 
+Single item style
+
 ``` swift
 @available(iOS 13, *) public protocol PreviewItemStyle
 ```

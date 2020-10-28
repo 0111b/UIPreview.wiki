@@ -17,7 +17,7 @@ Describes the preview that will be generated
 Creates the instance from suitable `UIView` subtype
 
 ``` swift
-init<Content>(_ content: Content.Type, configuration: UICatalog.PreviewConfiguration = .init(), title: String? = nil) where Content: UIViewCatalogPresentable
+init<Content>(_ content: Content.Type, configuration: UICatalog.PreviewConfiguration = .init(), title: String? = nil) where Content: UICatalogPresentable
 ```
 
 #### Parameters

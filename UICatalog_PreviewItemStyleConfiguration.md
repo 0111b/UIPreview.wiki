@@ -1,5 +1,7 @@
 # UICatalog.PreviewItemStyleConfiguration
 
+Data passed to preview item rederer
+
 ``` swift
 @available(iOS 13, *) public struct PreviewItemStyleConfiguration
 ```

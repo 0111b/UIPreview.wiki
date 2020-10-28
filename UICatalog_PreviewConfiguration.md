@@ -42,6 +42,16 @@ updated configuration
 
 ### `with(itemStyle:)`
 
+Sets the style of a single preview item
+
 ``` swift
 public func with(itemStyle: PreviewItemStyle) -> UICatalog.PreviewConfiguration
 ```
+
+#### Parameters
+
+  - itemStyle: item style
+
+#### Returns
+
+updated configuration
